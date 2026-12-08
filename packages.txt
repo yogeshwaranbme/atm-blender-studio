@@ -1,0 +1,6 @@
+ffmpeg
+libxi6
+libxkbcommon-x11-0
+libsm6
+libxrender1
+libgl1
